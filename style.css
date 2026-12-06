@@ -1359,3 +1359,16 @@ button.group-title + .level-grid { margin: 10px 0 6px; padding-left: 12px; borde
 .key.choice:has(.kk-e) { white-space: nowrap; }
 .key.choice.right .kk-g { background: rgba(255, 255, 255, .25); }
 .key.choice.right .kk-p { color: #fff; }
+
+/* ---------- おおきい かずの ひきざん（3けた − 2けた） ---------- */
+.level-card.subn { border-color: #b6e3c6; }
+.hissan.sn .sn-mark { font-size: .42em; color: #e07b00; align-self: end; line-height: 1.1; }
+.hissan.sn .sn-strike { text-decoration: line-through; text-decoration-color: #e07b00; text-decoration-thickness: .07em; opacity: .55; }
+.sn-q { font-size: 1.1em; font-weight: bold; color: var(--ink); }
+.sn-big { font-size: clamp(44px, 7vw, 72px); font-weight: bold; white-space: nowrap; }
+.sn-think { display: flex; flex-direction: column; align-items: center; gap: 10px; font-size: clamp(22px, 3vw, 30px); font-weight: bold; text-align: center; }
+.sn-think span { font-size: 80px; }
+.sn-think small { font-size: 18px; color: var(--sub); font-weight: normal; }
+.sn-tip { display: flex; flex-direction: column; gap: 10px; font-size: clamp(22px, 3.2vw, 34px); font-weight: bold; text-align: center; line-height: 1.4; }
+.sn-tip .sn-tip-title { font-size: .7em; color: #b07d00; }
+.sn-tip b { color: var(--green); }

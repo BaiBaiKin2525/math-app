@@ -1,5 +1,5 @@
 // オフラインで動かすためのキャッシュ。ファイルを変えたら VERSION を上げる。
-const VERSION = 'v62';
+const VERSION = 'v63';
 const FILES = [
   './',
   'index.html',
@@ -19,6 +19,7 @@ const FILES = [
   'kakezan.js',
   'kakudo.js',
   'kakko.js',
+  'hikizan3.js',
   'tenkai.js',
   'net3d.js',
   'solid3d.js',
